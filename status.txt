@@ -1,0 +1,5 @@
+v0.34.4 windows=success mac=success release=success 2027-01-02T13:36:30Z
+total 43696
+-rw-r--r-- 1 runner runner 18266689 Jan  2 13:36 Scholia-0.34.4-mac.app.tar.gz
+-rw-r--r-- 1 runner runner 18309110 Jan  2 13:36 Scholia-0.34.4-mac.dmg
+-rw-r--r-- 1 runner runner  8164676 Jan  2 13:36 Scholia-0.34.4-windows-setup.exe
